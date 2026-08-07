@@ -1,0 +1,17 @@
+{
+  "name": "civil-rights-assistant",
+  "description": "Skills for a civil rights litigation practice focused on police misconduct: intake and case evaluation, § 1983 and C.R.S. § 13-21-131 claim frameworks, complaint drafting, qualified immunity briefing, discovery, and deadline management. Built for Colorado / 10th Circuit practice; designed to work alongside the DingDuff legal research, analysis, and citation skills.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Kosloski Law",
+    "email": "jkosloski@kosloskilaw.com"
+  },
+  "keywords": [
+    "legal",
+    "civil-rights",
+    "section-1983",
+    "police-misconduct",
+    "litigation",
+    "colorado"
+  ]
+}

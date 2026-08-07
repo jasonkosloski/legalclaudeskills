@@ -1,0 +1,14 @@
+{
+  "name": "kosloski-law",
+  "owner": {
+    "name": "Kosloski Law",
+    "email": "jkosloski@kosloskilaw.com"
+  },
+  "plugins": [
+    {
+      "name": "civil-rights-assistant",
+      "source": "./",
+      "description": "Civil rights litigation assistant: police-misconduct intake, § 1983 / C.R.S. § 13-21-131 claim frameworks, complaint drafting, qualified immunity briefing, discovery, and deadlines for Colorado / 10th Circuit practice."
+    }
+  ]
+}
